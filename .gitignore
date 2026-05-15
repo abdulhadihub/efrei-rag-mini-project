@@ -1,0 +1,4 @@
+.env
+task.md
+*.log
+__pycache__/
